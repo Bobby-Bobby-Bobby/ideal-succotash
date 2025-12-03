@@ -1,0 +1,6 @@
+brew install git-xet
+git xet install
+git clone https://huggingface.co/spaces/xmg333/unsloth-phi-4-GGUF
+GIT_LFS_SKIP_SMUDGE=1 git clone https://huggingface.co/spaces/xmg333/unsloth-phi-4-GGUF
+curl -LsSf https://hf.co/cli/install.sh | bash
+hf download xmg333/unsloth-phi-4-GGUF --repo-type=space
